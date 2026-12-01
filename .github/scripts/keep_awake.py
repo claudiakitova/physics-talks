@@ -9,6 +9,7 @@ from playwright.sync_api import sync_playwright
 SITES = [
     # (url, text that appears once the site has loaded)
     ("https://physics-talks.streamlit.app/", "PhysicsTalks"),
+    ("https://ask-your-db.streamlit.app/", "Ask your data"),
     ("https://claudiakitova.github.io/moon-base-fire-evidence/", "Moon"),
 ]
 WAKE_BUTTON = "Yes, get this app back up!"

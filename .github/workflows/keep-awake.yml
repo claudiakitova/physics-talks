@@ -1,10 +1,10 @@
-name: daily-keep-awake
+name: keep-awake
 
-# Every day: opens the live sites in a browser so the Streamlit app doesn't fall asleep,
+# Every 4 hours: opens the live sites in a browser so the Streamlit apps don't fall asleep,
 # and opens an issue if one of them isn't loading.
 on:
   schedule:
-    - cron: "17 7 * * *"   # daily, 07:17 UTC
+    - cron: "17 */4 * * *"   # every 4 hours
   workflow_dispatch:
 
 permissions:
