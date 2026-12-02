@@ -47,6 +47,8 @@ After adding or removing papers in `data/`, rebuild the index with `python build
 
 On the 1st and 15th of each month, a GitHub Action searches [OpenAlex](https://openalex.org) for new open-access papers on the library's topics (orbital ordering, Jahn-Teller, multiferroics, magnetoelectrics, transition-metal oxides) and opens a pull request with the PDFs. Only papers under open licenses (CC BY, CC BY-SA, CC0, public domain) are added. Merging the pull request adds them to the library, and the search index rebuilds automatically. Every added paper is listed in [data/papers.json](data/papers.json).
 
+Streamlit Community Cloud puts apps to sleep when nobody visits. Another GitHub Action opens the app every 4 hours so it stays awake.
+
 ## Tools
 
 Python, Streamlit, LlamaIndex, Google Gemini, FastEmbed
