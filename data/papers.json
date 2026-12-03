@@ -74,6 +74,118 @@
         "transition metal oxide"
       ],
       "added": "2026-11-15"
+    },
+    {
+      "file": "X.Shi_Chiral_polar-nematic_charge_density_wave_and_superconductivity_in_kagome_metals.pdf",
+      "title": "Chiral polar-nematic charge density wave and superconductivity in kagome metals",
+      "authors": [
+        "Xingwei Shi",
+        "Geng Li",
+        "Zhan Wang",
+        "Chuqi Zhang",
+        "Ke Zhu",
+        "Keyu Zeng",
+        "Zikun Tang",
+        "Li Huang",
+        "Zhen ZHAO",
+        "Jianping Sun",
+        "Xiao Liu",
+        "Jin-Guang Cheng",
+        "Chengmin Shen",
+        "Shu Ping Lau",
+        "Kian Ping Loh",
+        "Haitao Yang",
+        "Xiao Lin",
+        "Ziqiang Wang",
+        "Hong-Jun Gao"
+      ],
+      "published": "2026-11-30",
+      "doi": "https://doi.org/10.1103/krz9-cjx5",
+      "openalex_id": "https://openalex.org/W7155414886",
+      "pdf_url": "https://arxiv.org/pdf/2604.20546",
+      "license": "cc-by",
+      "topics": [
+        "magnetoelectric"
+      ],
+      "added": "2026-12-02"
+    },
+    {
+      "file": "A.Mehta_Strain-induced_non-trivial_band_topology_and_large_magnetoresistance_in.pdf",
+      "title": "Strain-induced non-trivial band topology and large magnetoresistance in epitaxial SrTaO$_3$ thin films",
+      "authors": [
+        "Aditya Mehta",
+        "Soumyakanta Panda",
+        "Pratik Sahu",
+        "Amit Chauhan",
+        "Dibyajyoti Sahoo",
+        "Shwetha G. Bhat",
+        "Rohit Soni",
+        "Goutam Tripathy",
+        "Niharika Mohapatra",
+        "B. R. K. Nanda",
+        "D. Samal"
+      ],
+      "published": "2026-11-23",
+      "doi": "https://doi.org/10.48550/arxiv.2611.30681",
+      "openalex_id": "https://openalex.org/W7239418188",
+      "pdf_url": "https://arxiv.org/pdf/2611.30681",
+      "license": "cc-by",
+      "topics": [
+        "transition metal oxide"
+      ],
+      "added": "2026-12-02"
+    },
+    {
+      "file": "H.Veiga_Local_orbital_magnetization_and_Chern_markers_from_equilibrium_local_currents.pdf",
+      "title": "Local orbital magnetization and Chern markers from equilibrium local currents",
+      "authors": [
+        "H. P. Veiga",
+        "Aires Ferreira",
+        "Caio Lewenkopf",
+        "João M. Viana Parente Lopes"
+      ],
+      "published": "2026-11-19",
+      "doi": "https://doi.org/10.48550/arxiv.2611.26599",
+      "openalex_id": "https://openalex.org/W7237034531",
+      "pdf_url": "https://arxiv.org/pdf/2611.26599",
+      "license": "cc-by",
+      "topics": [
+        "magnetoelectric"
+      ],
+      "added": "2026-12-02"
+    },
+    {
+      "file": "Y.Band_Dynamics_of_a_Single-Domain_Dissipative_Magnetic_Gyroscope_in_Electric_and.pdf",
+      "title": "Dynamics of a Single-Domain Dissipative Magnetic Gyroscope in Electric and Magnetic Fields",
+      "authors": [
+        "Y. B. Band",
+        "Igor Kuzmenko"
+      ],
+      "published": "2026-11-17",
+      "doi": "https://doi.org/10.48550/arxiv.2611.23167",
+      "openalex_id": "https://openalex.org/W7236180074",
+      "pdf_url": "https://arxiv.org/pdf/2611.23167",
+      "license": "cc-by",
+      "topics": [
+        "magnetoelectric"
+      ],
+      "added": "2026-12-02"
+    },
+    {
+      "file": "J.Venderbos_Berry-phase_polarization_and_orbital-magnetization_responses_of_insulators.pdf",
+      "title": "Berry-phase polarization and orbital-magnetization responses of insulators: Formulas for generalized polarizabilities and their application",
+      "authors": [
+        "Jörn W. F. Venderbos"
+      ],
+      "published": "2026-11-16",
+      "doi": "https://doi.org/10.1103/wsbz-8dtg",
+      "openalex_id": "https://openalex.org/W7117136311",
+      "pdf_url": "https://arxiv.org/pdf/2512.19380",
+      "license": "cc-by",
+      "topics": [
+        "magnetoelectric"
+      ],
+      "added": "2026-12-02"
     }
   ]
 }
