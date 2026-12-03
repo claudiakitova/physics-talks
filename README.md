@@ -4,7 +4,7 @@ A chatbot that answers condensed matter physics questions from a library of abou
 
 Ask something like "What drives orbital ordering in KCuF3?" and it finds the relevant passages in the papers and answers from them.
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://physics-talks.streamlit.app/)
+[![Open in Streamlit](https://img.shields.io/badge/Open_in_Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://physics-talks.streamlit.app/)
 
 ## The library
 
