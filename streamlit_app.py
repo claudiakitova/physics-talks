@@ -128,7 +128,8 @@ with st.sidebar:
     st.markdown("**In the library**")
     st.markdown("\n".join(f"- {t}" for t in TOPICS))
     if available:
-        service = st.selectbox("AI service", available, on_change=reset_chat)
+        service = st.selectbox("AI service", available, on_change=reset_chat,
+                               format_func=lambda s: "Amazon Ergo (via Hugging Face)" if s == "Hugging Face" else s)
         model = st.selectbox("Model", SERVICES[service]["models"], key=f"model_{service}", on_change=reset_chat)
     st.button("New chat", on_click=reset_chat, use_container_width=True)
 
