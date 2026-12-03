@@ -42,29 +42,7 @@ assert at.selectbox[0].options == ["Amazon Ergo"], f"Wrong services: {at.selectb
 at.chat_input[0].set_value("Why are multiferroics so rare?").run()
 assert not at.exception, f"App crashed on a question with Ergo: {at.exception}"
 
-# 3. A service that refuses (no credits) gives one sentence, not a crash.
-class NoCredits(Exception):
-    status_code = 402
-
-
-def refuse(*args, **kwargs):
-    raise NoCredits("Error code: 402")
-
-
-class Broke(MockLLM):  # every way of asking the model is refused
-    chat = complete = predict = stream_chat = stream_complete = stream = refuse
-
-
-openai_like.OpenAILike = lambda **kwargs: Broke(max_tokens=10)
-at = AppTest.from_file(APP, default_timeout=600)
-at.secrets["hf_key"] = "test"
-at.run()
-at.chat_input[0].set_value("Why are multiferroics so rare?").run()
-assert not at.exception, f"App crashed when the service refused: {at.exception}"
-assert at.error and "out of credits" in at.error[0].value, f"No credits message: {[e.value for e in at.error]}"
-openai_like.OpenAILike = lambda **kwargs: MockLLM(max_tokens=10)
-
-# 4. Without a key: the app explains what to do instead of crashing.
+# 3. Without a key: the app explains what to do instead of crashing.
 at = AppTest.from_file(APP)
 at.run()
 assert at.error and "gemini_key" in at.error[0].value, "Missing-key message not shown"

@@ -81,20 +81,6 @@ if secret("gemini_model") and secret("gemini_model") not in SERVICES["Gemini"]["
 available = [name for name, service in SERVICES.items() if secret(service["secret"])]
 
 
-def explain(service, error):
-    """Turns a failed request into one sentence: 401 wrong key, 402 no credits, 429 limit, 5xx busy."""
-    name = "Amazon Ergo" if service == "Hugging Face" else service
-    text = str(error)
-    code = getattr(error, "status_code", None) or getattr(error, "code", None)
-    if code in (401, 403) or "401" in text or "api key" in text.lower():
-        return f"The {service} key in the app's secrets didn't work."
-    if code == 402 or "402" in text:
-        return f"{name} isn't available right now: the {service} account is out of credits. Choose another AI service in the sidebar."
-    if code == 429 or "429" in text:
-        return f"{name} reached its limit. Wait a minute, or choose another AI service in the sidebar."
-    return f"{name} couldn't answer right now. Try again, or choose another AI service in the sidebar."
-
-
 def make_llm(service, model):
     key = secret(SERVICES[service]["secret"])
     if service == "Gemini":
@@ -217,13 +203,7 @@ if prompt:
     show_message(user_message)
     with st.chat_message("assistant", avatar=BOT):
         with st.spinner("Searching the papers..."):
-            try:
-                response = st.session_state.chat_engine.chat(prompt)
-            except Exception as error:  # bad key, no credits, limit reached, service down
-                st.session_state.messages.pop()  # forget the question so it can be asked again
-                st.session_state.pop("chat_engine", None)
-                st.error(explain(service, error))
-                st.stop()
+            response = st.session_state.chat_engine.chat(prompt)
     answer = {
         "role": "assistant",
         "content": response.response,
