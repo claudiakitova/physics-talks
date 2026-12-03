@@ -38,7 +38,7 @@ at = AppTest.from_file(APP, default_timeout=600)
 at.secrets["hf_key"] = "test"
 at.run()
 assert not at.exception, f"App crashed with only hf_key: {at.exception}"
-assert at.selectbox[0].options == ["Amazon Ergo (via Hugging Face)"], f"Wrong services: {at.selectbox[0].options}"
+assert at.selectbox[0].options == ["Amazon Ergo"], f"Wrong services: {at.selectbox[0].options}"
 at.chat_input[0].set_value("Why are multiferroics so rare?").run()
 assert not at.exception, f"App crashed on a question with Ergo: {at.exception}"
 
