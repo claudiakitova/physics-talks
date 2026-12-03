@@ -1,4 +1,5 @@
 import io
+import re
 import shutil
 import urllib.request
 import zipfile
@@ -105,9 +106,15 @@ def source_list(nodes):
     return lines
 
 
+def fix_math(text):
+    """Some models write formulas between backslash-brackets; Streamlit renders only $ and $$."""
+    text = re.sub(r"\\\[(.+?)\\\]", lambda m: "$$" + m.group(1).strip() + "$$", text, flags=re.S)
+    return re.sub(r"\\\((.+?)\\\)", lambda m: "$" + m.group(1).strip() + "$", text, flags=re.S)
+
+
 def show_message(message):
     with st.chat_message(message["role"], avatar=BOT if message["role"] == "assistant" else USER):
-        st.markdown(message["content"])
+        st.markdown(fix_math(message["content"]))
         if message.get("sources"):
             with st.expander(f"Sources ({len(message['sources'])})"):
                 st.markdown(
