@@ -51,7 +51,11 @@ def refuse(*args, **kwargs):
     raise NoCredits("Error code: 402")
 
 
-openai_like.OpenAILike = lambda **kwargs: type("Broke", (MockLLM,), {"chat": refuse})(max_tokens=10)
+class Broke(MockLLM):  # every way of asking the model is refused
+    chat = complete = predict = stream_chat = stream_complete = stream = refuse
+
+
+openai_like.OpenAILike = lambda **kwargs: Broke(max_tokens=10)
 at = AppTest.from_file(APP, default_timeout=600)
 at.secrets["hf_key"] = "test"
 at.run()
