@@ -112,9 +112,14 @@ def fix_math(text):
     return re.sub(r"\\\((.+?)\\\)", lambda m: "$" + m.group(1).strip() + "$", text, flags=re.S)
 
 
+def fix_page_marks(text):
+    """Some models cite pages as 【page_label: 289】; show them as (p. 289)."""
+    return re.sub(r"\s*【\s*page_label:\s*([^】]+?)\s*】", lambda m: f" (p. {m.group(1)})", text)
+
+
 def show_message(message):
     with st.chat_message(message["role"], avatar=BOT if message["role"] == "assistant" else USER):
-        st.markdown(fix_math(message["content"]))
+        st.markdown(fix_page_marks(fix_math(message["content"])))
         if message.get("sources"):
             with st.expander(f"Sources ({len(message['sources'])})"):
                 st.markdown(
