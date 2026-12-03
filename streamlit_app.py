@@ -7,6 +7,7 @@ from pathlib import Path
 import streamlit as st
 from llama_index.core import Settings, StorageContext, load_index_from_storage
 from llama_index.llms.google_genai import GoogleGenAI
+from llama_index.llms.openai_like import OpenAILike
 
 from local_embedding import LocalEmbedding
 
@@ -52,15 +53,40 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
-try:
-    api_key = st.secrets["gemini_key"]
-except Exception:  # no secrets file, or the key is missing
-    api_key = None
+# The AI services that can write the answers, with the same models as ask-your-db. A service
+# shows up in the sidebar only when its key is in the app's secrets. Mistral, Groq and the
+# Hugging Face router (which runs Amazon's Ergo) take OpenAI-style requests.
+SERVICES = {
+    "Gemini": {"secret": "gemini_key",
+               "models": ["gemini-3.8-flash", "gemini-3.7-flash", "gemini-3.5-flash-lite"]},
+    "Mistral": {"secret": "mistral_key", "url": "https://api.mistral.ai/v1",
+                "models": ["mistral-large-latest", "mistral-medium-latest", "mistral-small-latest"]},
+    "Groq": {"secret": "groq_key", "url": "https://api.groq.com/openai/v1",
+             "models": ["openai/gpt-oss-120b", "openai/gpt-oss-20b"]},
+    "Hugging Face": {"secret": "hf_key", "url": "https://router.huggingface.co/v1",
+                     "models": ["Amazon-FMR/Ergo"]},
+}
 
-try:
-    model = st.secrets["gemini_model"]
-except Exception:
-    model = "gemini-3.6-flash"
+
+def secret(name):
+    try:
+        return st.secrets[name]
+    except Exception:  # no secrets file, or this key is missing
+        return None
+
+
+# An older setting: gemini_model in the secrets puts that model first in Gemini's list.
+if secret("gemini_model") and secret("gemini_model") not in SERVICES["Gemini"]["models"]:
+    SERVICES["Gemini"]["models"].insert(0, secret("gemini_model"))
+available = [name for name, service in SERVICES.items() if secret(service["secret"])]
+
+
+def make_llm(service, model):
+    key = secret(SERVICES[service]["secret"])
+    if service == "Gemini":
+        return GoogleGenAI(model=model, api_key=key, temperature=0.3)
+    return OpenAILike(model=model, api_base=SERVICES[service]["url"], api_key=key, temperature=0.3,
+                      is_chat_model=True, context_window=128000)
 
 
 def paper_name(file_name):
@@ -101,6 +127,9 @@ with st.sidebar:
     st.caption(f"Answers come from {paper_count} papers and books on condensed matter physics.")
     st.markdown("**In the library**")
     st.markdown("\n".join(f"- {t}" for t in TOPICS))
+    if available:
+        service = st.selectbox("AI service", available, on_change=reset_chat)
+        model = st.selectbox("Model", SERVICES[service]["models"], key=f"model_{service}", on_change=reset_chat)
     st.button("New chat", on_click=reset_chat, use_container_width=True)
 
 st.title("PhysicsTalks")
@@ -110,11 +139,11 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
-if not api_key:
-    st.error("Add your Gemini API key to the app's secrets as `gemini_key`.")
+if not available:
+    st.error("Add an API key to the app's secrets: `gemini_key`, `mistral_key`, `groq_key` or `hf_key`.")
     st.stop()
 
-Settings.llm = GoogleGenAI(model=model, api_key=api_key, temperature=0.3)
+Settings.llm = make_llm(service, model)
 
 
 INDEX_URL = "https://github.com/claudiakitova/physics-talks/releases/download/index/storage.zip"
@@ -151,7 +180,7 @@ if "messages" not in st.session_state:
     reset_chat()
 if "chat_engine" not in st.session_state:
     st.session_state.chat_engine = index.as_chat_engine(
-        chat_mode="condense_plus_context", system_prompt=SYSTEM_PROMPT
+        chat_mode="condense_plus_context", system_prompt=SYSTEM_PROMPT, llm=Settings.llm
     )
 
 for message in st.session_state.messages:

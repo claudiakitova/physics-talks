@@ -20,22 +20,24 @@ The PDFs in [data/](data/) cover:
 
 1. The papers are split into passages and indexed for search with a small free model that runs inside the app. The index is stored as a release download, so the app starts in seconds.
 2. For each question, the app finds the most relevant passages.
-3. Google Gemini writes the answer from those passages and remembers the conversation.
+3. The AI service chosen in the sidebar writes the answer from those passages and remembers the conversation. It can be Google Gemini, Mistral, Groq, or Amazon's Ergo through Hugging Face, whichever have a key in the app's secrets.
 
 The interface is built with Streamlit's chat elements.
 
 ## Run it yourself
 
-1. Get a free Gemini API key at https://aistudio.google.com/apikey.
+1. Get an API key from at least one service: [Gemini](https://aistudio.google.com/apikey) or [Groq](https://console.groq.com/keys) (both free), [Mistral](https://console.mistral.ai/api-keys) (prepaid credits from January 1, 2027), or [Hugging Face](https://huggingface.co/settings/tokens) for Amazon's Ergo (paid from your Hugging Face credits).
 2. Install the requirements:
    ```
    pip install -r requirements.txt
    ```
-3. Create `.streamlit/secrets.toml` with your key:
+3. Create `.streamlit/secrets.toml` with the keys you have. Each service with a key shows up in the sidebar:
    ```
    gemini_key = "..."
+   mistral_key = "..."
+   groq_key = "..."
+   hf_key = "..."
    ```
-   To use a different model than `gemini-3.6-flash`, add `gemini_model = "..."` on the next line.
 4. Start the app:
    ```
    streamlit run streamlit_app.py
@@ -51,4 +53,4 @@ Streamlit Community Cloud puts apps to sleep when nobody visits. Another GitHub 
 
 ## Tools
 
-Python, Streamlit, LlamaIndex, Google Gemini, FastEmbed
+Python, Streamlit, LlamaIndex, Google Gemini, Mistral, Groq, Amazon Ergo via Hugging Face, FastEmbed
