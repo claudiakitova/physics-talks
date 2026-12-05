@@ -47,7 +47,7 @@ After adding or removing papers in `data/`, rebuild the index with `python build
 
 ## New papers
 
-On the 1st and 15th of each month, a GitHub Action searches [OpenAlex](https://openalex.org) for new open-access papers on the library's topics (orbital ordering, Jahn-Teller, multiferroics, magnetoelectrics, transition-metal oxides) and opens a pull request with the PDFs. Only papers under open licenses (CC BY, CC BY-SA, CC0, public domain) are added. Merging the pull request adds them to the library, and the search index rebuilds automatically. Every added paper is listed in [data/papers.json](data/papers.json).
+On the 1st and 15th of each month, a GitHub Action searches [OpenAlex](https://openalex.org) for new open-access papers on the library's topics (orbital ordering, Jahn-Teller, multiferroics, magnetoelectrics, transition-metal oxides, density-matrix and Landau theories of orbital order, the isotropic magnetic phase, orbital order in spinels, spin-orbit coupling with Jahn-Teller physics) and opens a pull request with the PDFs. Only papers under open licenses (CC BY, CC BY-SA, CC0, public domain) are added. It also checks for new papers citing a short list of watched papers (Gurin et al. 1989, Jirák 1992, Izyumov and Syromyatnikov 1998, the Borlakov papers, Shiotani et al. 2024); citing papers that aren't openly licensed are listed with a link in [data/watchlist.json](data/watchlist.json). Merging the pull request adds them to the library, and the search index rebuilds automatically. Every added paper is listed in [data/papers.json](data/papers.json).
 
 Streamlit Community Cloud puts apps to sleep when nobody visits. Another GitHub Action opens the app every 4 hours so it stays awake.
 
