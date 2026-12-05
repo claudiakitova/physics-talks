@@ -58,10 +58,8 @@ st.markdown(
 # shows up in the sidebar only when its key is in the app's secrets. Mistral, Groq and the
 # Hugging Face router (which runs Amazon's Ergo) take OpenAI-style requests.
 SERVICES = {
-    # Names from Google's model list (checked December 5, 2026); "latest" follows new releases.
     "Gemini": {"secret": "gemini_key",
-               "models": ["gemini-flash-latest", "gemini-3-flash-preview", "gemini-3.1-flash-lite",
-                          "gemini-2.5-flash"]},
+               "models": ["gemini-3.8-flash", "gemini-3.7-flash", "gemini-3.5-flash-lite"]},
     "Mistral": {"secret": "mistral_key", "url": "https://api.mistral.ai/v1",
                 "models": ["mistral-large-latest", "mistral-medium-latest", "mistral-small-latest"]},
     "Groq": {"secret": "groq_key", "url": "https://api.groq.com/openai/v1",
