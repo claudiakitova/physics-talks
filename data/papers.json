@@ -74,6 +74,113 @@
         "transition metal oxide"
       ],
       "added": "2026-11-15"
+    },
+    {
+      "file": "K.Roseler_A_ruby-lattice_chromium_telluride_Cr2_square_pyramids_and_modulated_magnetic.pdf",
+      "title": "A ruby-lattice chromium telluride: Cr$^{2+}$ square pyramids and modulated magnetic order in Cs$_2$Cr$_6$Te$_7$ and $A_4$Cr$_7$Te$_{10}$ ($A$ = Rb, Cs)",
+      "authors": [
+        "Kai Daniel Röseler",
+        "Felix Eder",
+        "Vladimir Pomjakushin",
+        "Samuel Moody",
+        "Harald O. Jeschke",
+        "Fabian O. von Rohr"
+      ],
+      "published": "2026-12-11",
+      "doi": "https://doi.org/10.48550/arxiv.2612.18180",
+      "openalex_id": "https://openalex.org/W7251523844",
+      "pdf_url": "https://arxiv.org/pdf/2612.18180",
+      "license": "cc-by",
+      "topics": [
+        "Jahn-Teller"
+      ],
+      "added": "2026-12-16"
+    },
+    {
+      "file": "A.Chatterjee_Perfect_nonreciprocal_axion-polaritons.pdf",
+      "title": "Perfect nonreciprocal axion-polaritons",
+      "authors": [
+        "Abhinava Chatterjee",
+        "Chao‐Xing Liu"
+      ],
+      "published": "2026-12-11",
+      "doi": "https://doi.org/10.1103/fqtb-vgym",
+      "openalex_id": "https://openalex.org/W7164587141",
+      "pdf_url": "https://arxiv.org/pdf/2606.04341",
+      "license": "cc-by",
+      "topics": [
+        "magnetoelectric"
+      ],
+      "added": "2026-12-16"
+    },
+    {
+      "file": "N.Heinsdorf_Higher_Berry_curvature_second_Chern_numbers_and_magnetoelectric_coupling_in.pdf",
+      "title": "Higher Berry curvature, second Chern numbers, and magnetoelectric coupling in crystalline insulators",
+      "authors": [
+        "Niclas Heinsdorf",
+        "Ken Shiozaki"
+      ],
+      "published": "2026-12-07",
+      "doi": "https://doi.org/10.1103/l4ld-5mhp",
+      "openalex_id": "https://openalex.org/W7165916971",
+      "pdf_url": "https://arxiv.org/pdf/2606.26096",
+      "license": "cc-by",
+      "topics": [
+        "magnetoelectric"
+      ],
+      "added": "2026-12-16"
+    },
+    {
+      "file": "J.Cao_Symmetry_Theory_of_Floquet_Unconventional_Magnets.pdf",
+      "title": "Symmetry Theory of Floquet Unconventional Magnets",
+      "authors": [
+        "Jiayu David Cao",
+        "Yuntian Liu",
+        "Igor Žutić"
+      ],
+      "published": "2026-12-01",
+      "doi": "https://doi.org/10.48550/arxiv.2612.01188",
+      "openalex_id": "https://openalex.org/W7242323626",
+      "pdf_url": "https://arxiv.org/pdf/2612.01188",
+      "license": "cc-by",
+      "topics": [
+        "magnetoelectric"
+      ],
+      "added": "2026-12-16"
+    },
+    {
+      "file": "X.Shi_Chiral_polar-nematic_charge_density_wave_and_superconductivity_in_kagome_metals.pdf",
+      "title": "Chiral polar-nematic charge density wave and superconductivity in kagome metals",
+      "authors": [
+        "Xingwei Shi",
+        "Geng Li",
+        "Zhan Wang",
+        "Chuqi Zhang",
+        "Ke Zhu",
+        "Keyu Zeng",
+        "Zikun Tang",
+        "Li Huang",
+        "Zhen ZHAO",
+        "Jianping Sun",
+        "Xiao Liu",
+        "Jin-Guang Cheng",
+        "Chengmin Shen",
+        "Shu Ping Lau",
+        "Kian Ping Loh",
+        "Haitao Yang",
+        "Xiao Lin",
+        "Ziqiang Wang",
+        "Hong-Jun Gao"
+      ],
+      "published": "2026-11-30",
+      "doi": "https://doi.org/10.1103/krz9-cjx5",
+      "openalex_id": "https://openalex.org/W7155414886",
+      "pdf_url": "https://arxiv.org/pdf/2604.20546",
+      "license": "cc-by",
+      "topics": [
+        "magnetoelectric"
+      ],
+      "added": "2026-12-16"
     }
   ]
 }
