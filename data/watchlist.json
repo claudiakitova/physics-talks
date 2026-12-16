@@ -1,0 +1,21 @@
+{
+  "papers": [
+    {
+      "title": "Near-room-temperature compensated itinerant pyrochlore ferrimagnets, R InCo 4 (R = Dy − Tm)",
+      "authors": [
+        "Taiki Shiotani",
+        "Takeshi Waki",
+        "Yoshikazu Tabata",
+        "Hiroyuki Nakamura",
+        "I. Kézsmárki"
+      ],
+      "published": "2025-12-17",
+      "doi": "https://doi.org/10.1103/xgkd-6jv1",
+      "openalex_id": "https://openalex.org/W4417200459",
+      "reasons": [
+        "cites Shiotani et al. 2024"
+      ],
+      "added": "2026-12-16"
+    }
+  ]
+}
