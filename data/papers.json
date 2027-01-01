@@ -74,6 +74,98 @@
         "transition metal oxide"
       ],
       "added": "2026-11-15"
+    },
+    {
+      "file": "S.Pathak_Orbital-Order-Driven_Altermagnetism_with_Tunable_Spin_Transport_and.pdf",
+      "title": "Orbital-Order-Driven Altermagnetism with Tunable Spin Transport and Floquet-Engineered Odd-Parity Symmetries",
+      "authors": [
+        "Shantanu Pathak",
+        "Saswata Bhattacharya"
+      ],
+      "published": "2026-12-18",
+      "doi": "https://doi.org/10.48550/arxiv.2612.30081",
+      "openalex_id": "https://openalex.org/W7253787055",
+      "pdf_url": "https://arxiv.org/pdf/2612.30081",
+      "license": "cc-by",
+      "topics": [
+        "orbital ordering",
+        "orbital order"
+      ],
+      "added": "2027-01-01"
+    },
+    {
+      "file": "N.Heinsdorf_Higher_Berry_curvature_second_Chern_numbers_and_magnetoelectric_coupling_in.pdf",
+      "title": "Higher Berry curvature, second Chern numbers, and magnetoelectric coupling in crystalline insulators",
+      "authors": [
+        "Niclas Heinsdorf",
+        "Ken Shiozaki"
+      ],
+      "published": "2026-12-30",
+      "doi": "https://doi.org/10.1103/l4ld-5mhp",
+      "openalex_id": "https://openalex.org/W7165916971",
+      "pdf_url": "https://arxiv.org/pdf/2606.26096",
+      "license": "cc-by",
+      "topics": [
+        "magnetoelectric"
+      ],
+      "added": "2027-01-01"
+    },
+    {
+      "file": "M.Ghasemi-Noureyni_Staggered_valence-bond_solid_in_weakly_coupled_ionic_Hubbard_chains.pdf",
+      "title": "Staggered valence-bond solid in weakly coupled ionic Hubbard chains",
+      "authors": [
+        "Mohammad Ghasemi-Noureyni",
+        "Kh. Rostami",
+        "Reza Ajam",
+        "Mohsen Hafez-Torbati"
+      ],
+      "published": "2026-12-27",
+      "doi": "https://doi.org/10.48550/arxiv.2612.43865",
+      "openalex_id": "https://openalex.org/W7255071461",
+      "pdf_url": "https://arxiv.org/pdf/2612.43865",
+      "license": "cc-by",
+      "topics": [
+        "multiferroic"
+      ],
+      "added": "2027-01-01"
+    },
+    {
+      "file": "R.Dai_Screening-Boundary_Reversal_of_Supercurrent-Induced_Mechanical_Recoil_in.pdf",
+      "title": "Screening-Boundary Reversal of Supercurrent-Induced Mechanical Recoil in Structurally Chiral Superconductors",
+      "authors": [
+        "Rongzhen Dai"
+      ],
+      "published": "2026-12-25",
+      "doi": "https://doi.org/10.5281/zenodo.25626441",
+      "openalex_id": "https://openalex.org/W7254657972",
+      "pdf_url": "https://zenodo.org/records/25626442/files/P149_SM.pdf",
+      "license": "cc-by",
+      "topics": [
+        "magnetoelectric"
+      ],
+      "added": "2027-01-01"
+    },
+    {
+      "file": "A.Abdurrazaq_Electronic_Structure_and_Spin_Coherence_Properties_of_the_Negatively_Charged.pdf",
+      "title": "Electronic Structure and Spin Coherence Properties of the Negatively Charged Vacancy in Germanium",
+      "authors": [
+        "Abdulgaffar Abdurrazaq",
+        "Luigi Giacomazzi",
+        "Gabriela Herrero-Saboya",
+        "Layla Martin‐Samos",
+        "Antoine Jay",
+        "Anne Hémeryck",
+        "Stefano de Gironcoli"
+      ],
+      "published": "2026-12-24",
+      "doi": "https://doi.org/10.1088/1361-648x/aed326",
+      "openalex_id": "https://openalex.org/W7254312609",
+      "pdf_url": "https://iopscience.iop.org/article/10.1088/1361-648X/aed326/pdf",
+      "license": "cc-by",
+      "topics": [
+        "Jahn-Teller"
+      ],
+      "added": "2027-01-01"
     }
   ]
 }
